@@ -176,6 +176,7 @@ func (g *Game) StartRound() {
 			g.freeObj(int32(i))
 		}
 	}
+	g.apple = -1
 	g.snakeHuman = g.spawnSnake(2, GridHeight/2, DirRight, 0)
 	g.snakeAI = g.spawnSnake(GridWidth-3, GridHeight/2, DirLeft, 1)
 	g.SpawnApple()
